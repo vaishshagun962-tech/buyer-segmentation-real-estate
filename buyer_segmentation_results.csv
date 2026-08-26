@@ -1,0 +1,101 @@
+Buyer_ID,Age,Annual_Income_Lakh,Budget_Lakh,Investment_Horizon_Years,Risk_Appetite,Down_Payment_Percentage,Preferred_City,Segment,Investment_Profile,Recommendation
+1,32,7,214,5,2,43,Pune,3,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+2,31,49,214,9,1,69,Mumbai,3,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+3,26,11,80,4,5,18,Delhi NCR,4,Growth-Focused Investor,Recommend emerging locations with high future appreciation.
+4,37,47,204,9,4,43,Hyderabad,4,Growth-Focused Investor,Recommend emerging locations with high future appreciation.
+5,42,6,219,3,4,58,Bengaluru,2,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+6,34,19,220,6,1,26,Hyderabad,3,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+7,31,28,241,6,5,48,Mumbai,4,Growth-Focused Investor,Recommend emerging locations with high future appreciation.
+8,54,40,56,7,1,52,Delhi NCR,1,Rental Income Investor,"Recommend rental-ready units near offices, colleges, and metro stations."
+9,48,42,74,2,1,44,Bengaluru,1,Rental Income Investor,"Recommend rental-ready units near offices, colleges, and metro stations."
+10,30,20,246,2,4,50,Hyderabad,3,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+11,48,16,119,6,2,49,Mumbai,2,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+12,35,40,211,4,2,74,Hyderabad,3,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+13,42,46,201,9,2,56,Mumbai,3,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+14,39,8,231,6,4,49,Mumbai,2,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+15,38,42,249,6,2,78,Hyderabad,3,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+16,54,15,92,3,2,48,Delhi NCR,1,Rental Income Investor,"Recommend rental-ready units near offices, colleges, and metro stations."
+17,52,43,127,6,2,32,Delhi NCR,1,Rental Income Investor,"Recommend rental-ready units near offices, colleges, and metro stations."
+18,56,11,218,1,1,34,Pune,2,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+19,52,44,41,7,4,74,Delhi NCR,1,Rental Income Investor,"Recommend rental-ready units near offices, colleges, and metro stations."
+20,41,41,245,1,1,49,Bengaluru,3,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+21,32,24,136,3,4,15,Bengaluru,4,Growth-Focused Investor,Recommend emerging locations with high future appreciation.
+22,57,17,154,2,3,79,Delhi NCR,2,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+23,37,15,120,3,5,15,Delhi NCR,4,Growth-Focused Investor,Recommend emerging locations with high future appreciation.
+24,45,37,29,2,3,54,Pune,1,Rental Income Investor,"Recommend rental-ready units near offices, colleges, and metro stations."
+25,28,21,249,10,1,25,Hyderabad,3,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+26,29,40,221,3,2,75,Delhi NCR,3,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+27,35,22,160,10,4,42,Delhi NCR,4,Growth-Focused Investor,Recommend emerging locations with high future appreciation.
+28,37,25,127,6,4,72,Mumbai,4,Growth-Focused Investor,Recommend emerging locations with high future appreciation.
+29,40,20,41,6,1,44,Delhi NCR,1,Rental Income Investor,"Recommend rental-ready units near offices, colleges, and metro stations."
+30,39,6,43,1,2,23,Mumbai,1,Rental Income Investor,"Recommend rental-ready units near offices, colleges, and metro stations."
+31,46,10,156,4,3,77,Pune,2,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+32,59,14,210,10,5,75,Pune,2,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+33,55,32,73,2,1,70,Bengaluru,1,Rental Income Investor,"Recommend rental-ready units near offices, colleges, and metro stations."
+34,52,32,144,1,1,22,Hyderabad,1,Rental Income Investor,"Recommend rental-ready units near offices, colleges, and metro stations."
+35,46,12,88,4,2,72,Pune,2,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+36,52,17,96,8,2,24,Hyderabad,1,Rental Income Investor,"Recommend rental-ready units near offices, colleges, and metro stations."
+37,60,12,37,9,1,26,Pune,1,Rental Income Investor,"Recommend rental-ready units near offices, colleges, and metro stations."
+38,35,32,149,8,2,66,Mumbai,3,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+39,35,30,25,7,3,73,Bengaluru,1,Rental Income Investor,"Recommend rental-ready units near offices, colleges, and metro stations."
+40,52,50,212,9,4,34,Pune,4,Growth-Focused Investor,Recommend emerging locations with high future appreciation.
+41,43,19,39,10,5,22,Bengaluru,4,Growth-Focused Investor,Recommend emerging locations with high future appreciation.
+42,28,9,174,8,5,35,Mumbai,4,Growth-Focused Investor,Recommend emerging locations with high future appreciation.
+43,57,11,242,3,1,23,Pune,2,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+44,50,13,170,4,5,20,Delhi NCR,4,Growth-Focused Investor,Recommend emerging locations with high future appreciation.
+45,30,32,193,10,5,55,Bengaluru,4,Growth-Focused Investor,Recommend emerging locations with high future appreciation.
+46,38,48,208,6,2,48,Hyderabad,3,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+47,33,48,190,5,4,55,Mumbai,4,Growth-Focused Investor,Recommend emerging locations with high future appreciation.
+48,25,35,184,10,1,24,Delhi NCR,3,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+49,38,38,92,3,3,23,Pune,1,Rental Income Investor,"Recommend rental-ready units near offices, colleges, and metro stations."
+50,48,24,65,8,5,53,Delhi NCR,4,Growth-Focused Investor,Recommend emerging locations with high future appreciation.
+51,58,6,195,9,3,28,Pune,2,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+52,41,13,52,9,2,49,Bengaluru,1,Rental Income Investor,"Recommend rental-ready units near offices, colleges, and metro stations."
+53,38,27,77,5,5,77,Bengaluru,4,Growth-Focused Investor,Recommend emerging locations with high future appreciation.
+54,28,11,187,7,3,20,Mumbai,3,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+55,46,14,188,5,2,71,Delhi NCR,2,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+56,52,41,27,2,1,34,Delhi NCR,1,Rental Income Investor,"Recommend rental-ready units near offices, colleges, and metro stations."
+57,27,29,174,9,2,70,Pune,3,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+58,27,25,118,1,3,41,Pune,1,Rental Income Investor,"Recommend rental-ready units near offices, colleges, and metro stations."
+59,31,28,224,9,4,34,Pune,4,Growth-Focused Investor,Recommend emerging locations with high future appreciation.
+60,35,17,250,7,1,37,Bengaluru,3,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+61,51,48,246,4,3,35,Mumbai,4,Growth-Focused Investor,Recommend emerging locations with high future appreciation.
+62,49,8,244,8,2,40,Hyderabad,2,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+63,47,25,235,4,2,18,Pune,3,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+64,50,27,96,2,3,59,Delhi NCR,1,Rental Income Investor,"Recommend rental-ready units near offices, colleges, and metro stations."
+65,50,49,240,9,3,18,Mumbai,4,Growth-Focused Investor,Recommend emerging locations with high future appreciation.
+66,41,17,173,5,1,28,Delhi NCR,3,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+67,52,28,211,6,4,80,Mumbai,2,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+68,49,42,73,5,1,70,Mumbai,1,Rental Income Investor,"Recommend rental-ready units near offices, colleges, and metro stations."
+69,58,40,200,4,3,70,Mumbai,2,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+70,46,45,105,2,3,79,Bengaluru,1,Rental Income Investor,"Recommend rental-ready units near offices, colleges, and metro stations."
+71,51,26,128,5,5,31,Pune,4,Growth-Focused Investor,Recommend emerging locations with high future appreciation.
+72,51,48,122,3,5,53,Hyderabad,4,Growth-Focused Investor,Recommend emerging locations with high future appreciation.
+73,60,6,102,5,2,70,Delhi NCR,2,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+74,45,35,138,8,2,80,Hyderabad,3,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+75,35,48,46,5,5,57,Mumbai,4,Growth-Focused Investor,Recommend emerging locations with high future appreciation.
+76,40,49,104,4,2,33,Mumbai,1,Rental Income Investor,"Recommend rental-ready units near offices, colleges, and metro stations."
+77,27,21,146,10,1,73,Hyderabad,3,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+78,37,50,123,8,4,46,Pune,4,Growth-Focused Investor,Recommend emerging locations with high future appreciation.
+79,25,12,224,7,2,37,Delhi NCR,3,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+80,54,9,167,4,1,73,Pune,2,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+81,54,48,160,9,5,55,Hyderabad,4,Growth-Focused Investor,Recommend emerging locations with high future appreciation.
+82,57,33,237,9,4,35,Hyderabad,4,Growth-Focused Investor,Recommend emerging locations with high future appreciation.
+83,53,22,217,4,3,77,Pune,2,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+84,42,34,44,5,2,49,Bengaluru,1,Rental Income Investor,"Recommend rental-ready units near offices, colleges, and metro stations."
+85,45,40,45,3,2,44,Hyderabad,1,Rental Income Investor,"Recommend rental-ready units near offices, colleges, and metro stations."
+86,34,19,41,7,4,57,Delhi NCR,4,Growth-Focused Investor,Recommend emerging locations with high future appreciation.
+87,54,32,40,4,4,64,Delhi NCR,1,Rental Income Investor,"Recommend rental-ready units near offices, colleges, and metro stations."
+88,26,42,122,8,1,60,Bengaluru,3,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+89,49,32,162,9,5,43,Hyderabad,4,Growth-Focused Investor,Recommend emerging locations with high future appreciation.
+90,39,23,136,8,1,64,Bengaluru,3,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+91,50,16,240,8,2,18,Hyderabad,3,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+92,26,11,189,7,2,74,Pune,3,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+93,28,22,122,6,2,73,Bengaluru,3,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+94,46,30,96,7,3,25,Hyderabad,1,Rental Income Investor,"Recommend rental-ready units near offices, colleges, and metro stations."
+95,26,40,38,6,2,23,Mumbai,1,Rental Income Investor,"Recommend rental-ready units near offices, colleges, and metro stations."
+96,26,21,76,1,5,34,Pune,4,Growth-Focused Investor,Recommend emerging locations with high future appreciation.
+97,33,36,196,2,5,42,Hyderabad,4,Growth-Focused Investor,Recommend emerging locations with high future appreciation.
+98,41,29,67,10,5,29,Pune,4,Growth-Focused Investor,Recommend emerging locations with high future appreciation.
+99,44,12,173,1,3,63,Hyderabad,2,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
+100,37,10,176,4,1,53,Delhi NCR,3,Premium Property Buyer,Recommend luxury apartments and prime-location properties.
